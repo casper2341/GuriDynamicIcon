@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60194595871",
+    "project_id": "guridynamicicon",
+    "storage_bucket": "guridynamicicon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60194595871:android:a1145aa54c25eefc08e12a",
+        "android_client_info": {
+          "package_name": "com.guri.guridynamicicon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQ5Me9vDOjgNEFCOspR6tyjFUD7gykN34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
